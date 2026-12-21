@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Employee Management System</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <header>
+      <div>
+        <p class="eyebrow">EMPLOYEE DIRECTORY</p>
+        <h1>Employee Management</h1>
+        <p class="subtitle">View your team.</p>
+      </div>
+      <button id="refresh-btn" type="button">Refresh</button>
+    </header>
+    <section class="panel">
+      <div class="panel-heading"><h2>Employees</h2><span id="employee-count">Loading…</span></div>
+      <p id="status" role="status">Connecting to API…</p>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>ID</th><th>Name</th><th>Department</th></tr></thead>
+          <tbody id="employee-list"><tr><td colspan="3">Loading employees…</td></tr></tbody>
+        </table>
+      </div>
+    </section>
+    <footer>Employee Management System · Local DevOps Lab</footer>
+  </main>
+  <script src="app.js"></script>
+</body>
+</html>
